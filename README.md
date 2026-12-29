@@ -57,26 +57,6 @@ The app helps an astronaut **gather** health indicators, **evaluate** them at a 
 - **Private by design**: check-ins are stored only in the browser (`localStorage`). "Delete my data" removes them.
   Only the AI button sends today's values (no name) to the server.
 
-## How to run
-
-You need [Node.js](https://nodejs.org/) 18 or newer.
-
-```bash
-npm install
-npm run dev
-```
-
-Then open the address shown in the terminal (usually http://localhost:5173).
-
-To build for hosting (for example on Vercel or GitHub Pages):
-
-```bash
-npm run build     # output goes to the dist/ folder
-npm run preview   # check the built version locally
-```
-
-On Vercel: import the GitHub repository and keep the default settings (framework preset "Vite").
-
 ### Connecting Bluetooth devices
 
 Press **Connect device** in the Vitals panel and choose the device in the browser's list. BioMatrix reads the official
